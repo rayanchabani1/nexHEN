@@ -16,7 +16,7 @@ along with this program; see the file COPYING. If not, see
 <http://www.gnu.org/licenses/>.
 -->
 <toolbox>
-  <setting_list id="id_payloads" title="Payloads" detail="Start payloads and choose what loads with {NAME_SYM}" icon="payloads">
-    <setting_list id="id_auto_payloads" title="Load at Startup" detail="Choose automatic payloads" icon="autoload"/>
+  <setting_list id="id_payloads" title="الحمولات" detail="تشغيل الحمولات واختيار ما يُحمّل مع {NAME_SYM}" icon="payloads">
+    <setting_list id="id_auto_payloads" title="التحميل عند الإقلاع" detail="اختيار الحمولات التلقائية" icon="autoload"/>
   </setting_list>
 </toolbox>

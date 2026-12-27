@@ -20,7 +20,7 @@ along with this program; see the file COPYING. If not, see
   <img src="source/bootstrapper/assets/images/icons/logo.png" alt="nexHEN logo" width="180">
 </p>
 
-<h1 align="center">nexHEN</h1>
+<h1 align="center">gitHEN</h1>
 
 <p align="center">
   One homebrew enabler for PS4 and PS5: a native toolbox, instant plugins and everything else you need, on both consoles.

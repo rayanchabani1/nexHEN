@@ -16,17 +16,17 @@ along with this program; see the file COPYING. If not, see
 <http://www.gnu.org/licenses/>.
 -->
 <toolbox>
-  <setting_list id="id_cheats" title="Cheats &amp; Patches" detail="Cheats and patches for your games, and their downloads" icon="cheats">
-    <setting_list id="id_patches" title="Patches" detail="Game patches that apply when the game starts" icon="cheats">
-      <button id="id_dl_patches" title="Download Patches" detail="Gets the latest game patches" icon="download"/>
-      <list id="id_config_patches_source" title="Patch Source" detail="Where patch downloads come from">
+  <setting_list id="id_cheats" title="الغش والباتشات" detail="الغش والباتشات لألعابك، وتحميلاتها" icon="cheats">
+    <setting_list id="id_patches" title="الباتشات" detail="باتشات الألعاب التي تُطبّق عند بدء اللعبة" icon="cheats">
+      <button id="id_dl_patches" title="تحميل الباتشات" detail="يجلب أحدث باتشات الألعاب" icon="download"/>
+      <list id="id_config_patches_source" title="مصدر الباتشات" detail="مكان جلب تنزيلات الباتشات">
         <list_item id="id_config_patches_source_illusionyy" title="illusionyy"/>
         <list_item id="id_config_patches_source_shadps4" title="shadPS4"/>
       </list>
     </setting_list>
-    <button id="id_dl_cheats" title="Download Cheats" detail="Gets the latest cheats for the running game" icon="download" when="game"/>
-    <button id="id_dl_all_cheats" title="Download All Cheats" detail="Gets the cheats for every game" icon="download_all" when="no_game"/>
-    <list id="id_config_cheats_source" title="Cheat Source" detail="Where cheat downloads come from">
+    <button id="id_dl_cheats" title="تحميل الغش" detail="يجلب أحدث ملفات الغش للعبة الجارية" icon="download" when="game"/>
+    <button id="id_dl_all_cheats" title="تحميل كل الغش" detail="يجلب ملفات الغش لكل لعبة" icon="download_all" when="no_game"/>
+    <list id="id_config_cheats_source" title="مصدر الغش" detail="مكان جلب تنزيلات الغش">
       <list_item id="id_config_cheats_source_etahen" title="etaHEN"/>
       <list_item id="id_config_cheats_source_goldhen" title="GoldHEN"/>
       <list_item id="id_config_cheats_source_onionhen" title="OnionHEN"/>
